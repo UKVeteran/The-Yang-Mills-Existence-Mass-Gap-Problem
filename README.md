@@ -105,7 +105,7 @@ The primary roadblock to a rigorous proof is **asymptotic freedom** (awarded the
   <li><b>Low Energies / Long Distances (IR Regime):</b> The coupling constant $g \to \infty$. This causes <b>color confinement</b>—energy grows linearly with distance, making it impossible to isolate quarks or gluons without creating new particle-antiparticle pairs from the vacuum.</li>
 </ul>
 
-Because the coupling constant explodes at low energies, perturbative expansion (Taylor series approximations) completely breaks down. A valid proof requires a **non-perturbative** formulation of quantum field theory in four dimensions—a mathematical toolkit that does not yet fully exist.
+Because the coupling constant explodes at low energies, perturbative expansion (Taylor series approximations) completely breaks down. A valid proof requires a **non-perturbative** formulation of quantum field theory in four dimensions, a mathematical toolkit that does not yet fully exist.
 
 ---
 
